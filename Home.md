@@ -3,7 +3,7 @@
 ## Métricas utilizadas
 
 * Accuracy: Proporción de predicciones correctas sobre el total de predicciones.
-``𝐴𝑐𝑐𝑢𝑟𝑎𝑐𝑦= (𝑇𝑃+𝑇𝑁)/(𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁)
+  * 𝐴𝑐𝑐𝑢𝑟𝑎𝑐𝑦= (𝑇𝑃+𝑇𝑁)/(𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁)
 * TP: Verdaderos positivos (casos correctamente identificados como positivos)
 * TN: Verdaderos negativos (casos correctamente identificados como negativos)
 * FP: Falsos positivos (casos incorrectamente identificados como positivos)
