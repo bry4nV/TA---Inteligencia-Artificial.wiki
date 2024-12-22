@@ -1,3 +1,19 @@
-Welcome to the TA---Inteligencia-Artificial wiki!
+# Detección de enfermedades cardíacas con Machine Learning
 
-Resumen- El propósito principal de este trabajo es abordar el problema de la detección temprana de enfermedades cardiovasculares, un desafío crítico en salud pública debido a su alta mortalidad. La investigación busca desarrollar y evaluar modelos de machine learning para predecir la presencia de enfermedades cardiovasculares utilizando datos clínicos, lo que podría mejorar significativamente el diagnóstico temprano y reducir la carga en sistemas de salud. Para ello, se emplearon algoritmos como Regresión Logística, Random Forest y K-Nearest Neighbors, y algunos otros de ensamble como Random Forest, AdaBoost y XG Boost. Cada algoritmo fue evaluado mediante métricas como precisión, sensibilidad y F1-score. Entre los modelos, Random Forest alcanzó una precisión destacable, siendo el algoritmo más eficaz. Además, el uso de validación cruzada y optimización de hiper parámetros mejoró el rendimiento de los modelos. Los resultados sugieren que estos modelos pueden ser herramientas viables para el diagnóstico preliminar.
+## Métricas utilizadas
+
+* Accuracy: Proporción de predicciones correctas sobre el total de predicciones.
+𝐴𝑐𝑐𝑢𝑟𝑎𝑐𝑦=𝑇𝑃+𝑇𝑁𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁
+
+- TP: Verdaderos positivos (casos correctamente identificados como positivos)
+- TN: Verdaderos negativos (casos correctamente identificados como negativos)
+- FP: Falsos positivos (casos incorrectamente identificados como positivos)
+- FN: Falsos negativos (casos incorrectamente identificados como negativos)
+● Precision: Proporción de predicciones positivas correctas sobre todas las predicciones positivas.
+𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛=𝑇𝑃𝑇𝑃+𝐹𝑃
+●
+Recall: Proporción de casos positivos correctamente identificados sobre el total de casos positivos reales.
+𝑅𝑒𝑐𝑎𝑙𝑙=𝑇𝑃𝑇𝑃+𝐹𝑁
+●
+F1-Score: La media armónica de precisión y recall, útil cuando existe un desbalance entre clases.
+𝐹1=2 × 𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛×𝑅𝑒𝑐𝑎𝑙𝑙𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛+𝑅𝑒𝑐𝑎𝑙𝑙
